@@ -1,0 +1,293 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sama Handmade - قطع مميزة مصنوعة بعناية. تصفح المجموعة وتواصل معنا." />
+  <title>سما هاند ميد | Sama Handmade</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    /* Prevent flash: apply saved theme/lang before paint */
+    (function () {
+      try {
+        var t = localStorage.getItem('sama_theme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        var l = localStorage.getItem('sama_lang') || 'ar';
+        document.documentElement.lang = l;
+        document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Ambient glass background glows -->
+  <div class="ambient ambient-1" aria-hidden="true"></div>
+  <div class="ambient ambient-2" aria-hidden="true"></div>
+  <div class="ambient ambient-3" aria-hidden="true"></div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand glass-pill" href="#home" aria-label="Sama Handmade home">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo.png" alt="Sama Handmade logo" class="brand-logo" />
+        </span>
+        <span class="brand-name">Sama Handmade</span>
+      </a>
+
+      <div class="nav-links glass-pill" id="nav-links">
+        <a href="#home" class="nav-link" data-i18n="nav.home">الرئيسية</a>
+        <a href="#products" class="nav-link" data-i18n="nav.products">المجموعة</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">من نحن</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">تواصل معنا</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="glass-btn icon-btn" id="lang-toggle" aria-label="Switch language" title="English / عربي">
+          <span class="lang-label" id="lang-label">EN</span>
+        </button>
+        <button class="glass-btn icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="glass-btn icon-btn menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <span class="hero-badge glass-pill">
+            <span class="hero-badge-dot"></span>
+            <span data-i18n="hero.eyebrow">قطع مميزة تُصنع بعناية</span>
+          </span>
+          <h1 class="hero-title">
+            <span data-i18n="hero.titleLine1">لمسة خاصة</span>
+            <span class="hero-title-accent" data-i18n="hero.titleLine2">لكل تفصيلة</span>
+          </h1>
+          <p class="hero-text" data-i18n="hero.text">
+            اكتشف مجموعة مختارة من القطع الفريدة المصممة لتضيف جمالاً مميزاً لأسلوبك ومساحتك.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary glass-glow" href="#products" data-i18n="hero.ctaPrimary">تصفح المجموعة</a>
+            <a class="btn btn-glass" href="#contact" data-i18n="hero.ctaSecondary">تواصل معنا</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-glass-card glass-panel">
+            <div class="hero-logo-halo">
+              <div class="hero-logo-ring"></div>
+              <img src="assets/logo.png" alt="Sama Handmade" class="hero-logo" />
+            </div>
+            <div class="hero-card-footer">
+              <span class="hero-card-mark">Sama</span>
+              <span class="hero-card-line"></span>
+              <span class="hero-card-sub" data-i18n="about.note">صُنع بحب</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint glass-pill" href="#products" aria-label="Scroll to products">
+        <span data-i18n="hero.scroll">اكتشف المزيد</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </a>
+    </section>
+
+    <!-- ==================== FEATURES ==================== -->
+    <div class="features-strip">
+      <div class="container features-grid">
+        <div class="feature-item glass-panel">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </div>
+          <div>
+            <p class="feature-title" data-i18n="features.one.title">صُنع بعناية</p>
+            <p class="feature-text" data-i18n="features.one.text">اهتمام بكل تفصيلة صغيرة</p>
+          </div>
+        </div>
+        <div class="feature-item glass-panel">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <div>
+            <p class="feature-title" data-i18n="features.two.title">قطع فريدة</p>
+            <p class="feature-text" data-i18n="features.two.text">تصاميم مميزة بطابع خاص</p>
+          </div>
+        </div>
+        <div class="feature-item glass-panel">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+          </div>
+          <div>
+            <p class="feature-title" data-i18n="features.three.title">طلب سهل</p>
+            <p class="feature-text" data-i18n="features.three.text">راسلينا واطلبي قطعتك</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== PRODUCTS ==================== -->
+    <section class="section section-products" id="products">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow" data-i18n="products.eyebrow">المجموعة</p>
+            <h2 class="section-title" data-i18n="products.title">منتجاتنا</h2>
+            <p class="section-lead" data-i18n="products.lead">قطع مختارة بعناية، وكل قطعة لها طابعها الخاص.</p>
+          </div>
+          <a class="btn btn-glass btn-small" href="#contact" data-i18n="products.ask">اطلب قطعة خاصة</a>
+        </div>
+
+        <!-- Products are rendered from SamaStore (managed in admin.html) -->
+        <div class="products-grid" id="products-grid"></div>
+
+        <p class="products-note" data-i18n="products.note">
+          * الأسعار قابلة للتحديث — راسلينا للتأكيد والطلب.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section section-about" id="about">
+      <div class="container about-layout">
+        <div class="about-visual">
+          <div class="about-glass-card glass-panel">
+            <div class="about-glass-inner">
+              <img src="assets/logo.png" alt="Sama Handmade" class="about-logo" />
+            </div>
+            <div class="about-note glass-pill">
+              <span class="about-note-number">Sama</span>
+              <span class="about-note-text" data-i18n="about.note">صُنع بحب</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow" data-i18n="about.eyebrow">من نحن</p>
+          <h2 class="section-title" data-i18n="about.title">كل قطعة لها حكاية</h2>
+          <p class="about-text" data-i18n="about.text1">
+            في سما هاند ميد نصنع قطعاً مميزة بعناية واهتمام بالتفاصيل، لتمنحك شيئاً خاصاً يعبر عن ذوقك.
+          </p>
+          <p class="about-text" data-i18n="about.text2">
+            نؤمن أن اللمسة الشخصية تجعل كل قطعة مختلفة ومميزة — سواء كانت هدية أو شيئاً خاصاً بك.
+          </p>
+          <div class="about-points">
+            <div class="about-point"><span class="about-point-dot"></span><span data-i18n="about.point1">تصاميم أنيقة وبسيطة</span></div>
+            <div class="about-point"><span class="about-point-dot"></span><span data-i18n="about.point2">اهتمام بجودة التنفيذ</span></div>
+            <div class="about-point"><span class="about-point-dot"></span><span data-i18n="about.point3">إمكانية تنفيذ طلبات خاصة</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow" data-i18n="contact.eyebrow">تواصل معنا</p>
+          <h2 class="section-title" data-i18n="contact.title">نسعد برسالتك</h2>
+          <p class="section-lead" data-i18n="contact.lead">اختاري الطريقة الأنسب لكِ للتواصل ومتابعة أحدث أعمالنا.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card glass-panel" href="https://www.facebook.com/profile.php?id=100070979204719&amp;locale=ar_AR" target="_blank" rel="noopener noreferrer">
+            <div class="contact-icon contact-icon-fb" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06z"/></svg>
+            </div>
+            <div class="contact-card-body">
+              <p class="contact-name">Facebook</p>
+              <p class="contact-handle" data-i18n="contact.facebook">تابعينا وراسِلينا على فيسبوك</p>
+            </div>
+            <span class="contact-arrow" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </a>
+
+          <a class="contact-card glass-panel" href="https://www.instagram.com/sama_handmade19?evlk=MWpienppOGhtcW9mag==" target="_blank" rel="noopener noreferrer">
+            <div class="contact-icon contact-icon-ig" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
+            </div>
+            <div class="contact-card-body">
+              <p class="contact-name">Instagram</p>
+              <p class="contact-handle" data-i18n="contact.instagram">شاهدي أحدث الأعمال على انستجرام</p>
+            </div>
+            <span class="contact-arrow" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Sama Handmade logo" class="footer-logo" />
+        <div>
+          <p class="footer-name">Sama Handmade</p>
+          <p class="footer-tagline" data-i18n="footer.tagline">قطع مميزة تُصنع بعناية</p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <div class="footer-socials">
+          <a class="footer-social glass-btn" href="https://www.facebook.com/profile.php?id=100070979204719&amp;locale=ar_AR" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06z"/></svg>
+          </a>
+          <a class="footer-social glass-btn" href="https://www.instagram.com/sama_handmade19?evlk=MWpienppOGhtcW9mag==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Sama Handmade. <span data-i18n="footer.rights">كل الحقوق محفوظة.</span></p>
+    </div>
+  </footer>
+
+  <button class="back-to-top glass-btn" id="back-to-top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- ==================== FULL-SIZE PHOTO VIEWER ==================== -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Product photos">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <button class="lightbox-close glass-btn" id="lightbox-close" aria-label="Close">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev glass-btn" id="lightbox-prev" aria-label="Previous photo">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox-caption">
+        <span class="lightbox-title" id="lightbox-title"></span>
+        <span class="lightbox-counter" id="lightbox-counter"></span>
+      </figcaption>
+      <div class="lightbox-dots" id="lightbox-dots"></div>
+    </figure>
+    <button class="lightbox-nav lightbox-next glass-btn" id="lightbox-next" aria-label="Next photo">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
+  </div>
+
+  <script src="catalog.js"></script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
